@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meus Achados Online</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-pink-100 to-pink-200 min-h-screen flex flex-col items-center">
+  
+  <!-- Cabeçalho -->
+  <header class="text-center mt-8">
+    <img src="https://via.placeholder.com/120" alt="Logo" class="w-28 h-28 rounded-full mx-auto shadow-lg border-4 border-white">
+    <h1 class="text-2xl font-bold mt-4 text-gray-800">🌟 Meus Achados Online 🌟</h1>
+    <p class="text-gray-600">Produtos incríveis da Amazon, Shopee e Temu</p>
+  </header>
+
+  <!-- Grid de Produtos -->
+  <main class="grid grid-cols-2 sm:grid-cols-3 gap-6 p-6 max-w-6xl w-full">
+    
+    <!-- Produto 1 -->
+    <div class="bg-white rounded-2xl shadow-lg hover:scale-105 transition overflow-hidden">
+      <a href="https://www.amazon.com" target="_blank">
+        <img src="https://via.placeholder.com/300x300.png?text=Produto+1" alt="Produto 1" class="w-full h-48 object-cover">
+        <div class="p-3 text-center bg-pink-500 text-white font-semibold">Comprar na Amazon</div>
+      </a>
+    </div>
+
+    <!-- Produto 2 -->
+    <div class="bg-white rounded-2xl shadow-lg hover:scale-105 transition overflow-hidden">
+      <a href="https://www.shopee.com" target="_blank">
+        <img src="https://via.placeholder.com/300x300.png?text=Produto+2" alt="Produto 2" class="w-full h-48 object-cover">
+        <div class="p-3 text-center bg-orange-500 text-white font-semibold">Comprar na Shopee</div>
+      </a>
+    </div>
+
+    <!-- Produto 3 -->
+    <div class="bg-white rounded-2xl shadow-lg hover:scale-105 transition overflow-hidden">
+      <a href="https://www.temu.com" target="_blank">
+        <img src="https://via.placeholder.com/300x300.png?text=Produto+3" alt="Produto 3" class="w-full h-48 object-cover">
+        <div class="p-3 text-center bg-green-600 text-white font-semibold">Comprar na Temu</div>
+      </a>
+    </div>
+
+    <!-- Produto 4 -->
+    <div class="bg-white rounded-2xl shadow-lg hover:scale-105 transition overflow-hidden">
+      <a href="#">
+        <img src="https://via.placeholder.com/300x300.png?text=Produto+4" alt="Produto 4" class="w-full h-48 object-cover">
+        <div class="p-3 text-center bg-purple-500 text-white font-semibold">Comprar</div>
+      </a>
+    </div>
+
+    <!-- Produto 5 -->
+    <div class="bg-white rounded-2xl shadow-lg hover:scale-105 transition overflow-hidden">
+      <a href="#">
+        <img src="https://via.placeholder.com/300x300.png?text=Produto+5" alt="Produto 5" class="w-full h-48 object-cover">
+        <div class="p-3 text-center bg-blue-500 text-white font-semibold">Comprar</div>
+      </a>
+    </div>
+
+    <!-- Produto 6 -->
+    <div class="bg-white rounded-2xl shadow-lg hover:scale-105 transition overflow-hidden">
+      <a href="#">
+        <img src="https://via.placeholder.com/300x300.png?text=Produto+6" alt="Produto 6" class="w-full h-48 object-cover">
+        <div class="p-3 text-center bg-red-500 text-white font-semibold">Comprar</div>
+      </a>
+    </div>
+
+    <!-- Produto 7 -->
+    <div class="bg-white rounded-2xl shadow-lg hover:scale-105 transition overflow-hidden">
+      <a href="#">
+        <img src="https://via.placeholder.com/300x300.png?text=Produto+7" alt="Produto 7" class="w-full h-48 object-cover">
+        <div class="p-3 text-center bg-teal-500 text-white font-semibold">Comprar</div>
+      </a>
+    </div>
+
+    <!-- Produto 8 -->
+    <div class="bg-white rounded-2xl shadow-lg hover:scale-105 transition overflow-hidden">
+      <a href="#">
+        <img src="https://via.placeholder.com/300x300.png?text=Produto+8" alt="Produto 8" class="w-full h-48 object-cover">
+        <div class="p-3 text-center bg-yellow-500 text-white font-semibold">Comprar</div>
+      </a>
+    </div>
+
+    <!-- Produto 9 -->
+    <div class="bg-white rounded-2xl shadow-lg hover:scale-105 transition overflow-hidden">
+      <a href="#">
+        <img src="https://via.placeholder.com/300x300.png?text=Produto+9" alt="Produto 9" class="w-full h-48 object-cover">
+        <div class="p-3 text-center bg-indigo-500 text-white font-semibold">Comprar</div>
+      </a>
+    </div>
+
+    <!-- Produto 10 -->
+    <div class="bg-white rounded-2xl shadow-lg hover:scale-105 transition overflow-hidden">
+      <a href="#">
+        <img src="https://via.placeholder.com/300x300.png?text=Produto+10" alt="Produto 10" class="w-full h-48 object-cover">
+        <div class="p-3 text-center bg-cyan-500 text-white font-semibold">Comprar</div>
+      </a>
+    </div>
+
+    <!-- Produto 11 -->
+    <div class="bg-white rounded-2xl shadow-lg hover:scale-105 transition overflow-hidden">
+      <a href="#">
+        <img src="https://via.placeholder.com/300x300.png?text=Produto+11" alt="Produto 11" class="w-full h-48 object-cover">
+        <div class="p-3 text-center bg-gray-700 text-white font-semibold">Comprar</div>
+      </a>
+    </div>
+
+    <!-- Produto 12 -->
+    <div class="bg-white rounded-2xl shadow-lg hover:scale-105 transition overflow-hidden">
+      <a href="#">
+        <img src="https://via.placeholder.com/300x300.png?text=Produto+12" alt="Produto 12" class="w-full h-48 object-cover">
+        <div class="p-3 text-center bg-pink-700 text-white font-semibold">Comprar</div>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="text-gray-700 text-sm mt-6 mb-4">
+    © 2025 - Catálogo de Achados | Instagram <a href="https://instagram.com/seuperfil" class="text-pink-600 font-semibold">@seuperfil</a>
+  </footer>
+
+</body>
+</html>
